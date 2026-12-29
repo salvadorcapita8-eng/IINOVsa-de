@@ -1,0 +1,6 @@
+{
+  "name": "INOVSaúde — Clínica Dentária",
+  "description": "Proposta de redesign do website da clínica dentária INOVSaúde em Viana do Castelo, com foco em saúde oral, estética do sorriso e atendimento personalizado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
